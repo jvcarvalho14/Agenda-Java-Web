@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Cadastro de Contatos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Cadastro de Contatos</h1>
+
+    <!-- ✔️ nome do formulário + validação -->
+    <form name="frmContato" action="insert" method="post" onsubmit="return validar()">
+
+      <table>
+        <tr>
+          <td><label>Nome:</label></td>
+          <td><input type="text" name="nome"></td>
+        </tr>
+
+        <tr>
+          <td><label>Telefone:</label></td>
+          <td><input type="text" name="telefone"></td>
+        </tr>
+
+        <tr>
+          <td><label>Email:</label></td>
+          <td><input type="email" name="email"></td>
+        </tr>
+      </table>
+
+      <div class="btn-container">
+        <input type="submit" value="Adicionar" class="btn">
+      </div>
+
+    </form>
+
+  </div>
+
+ 
+  <script src="scripts/validador.js"></script>
+
+</body>
+</html>
