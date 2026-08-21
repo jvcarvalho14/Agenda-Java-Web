@@ -10,10 +10,10 @@ public class DAO {
 	/** MOULO DE CONEXÃO **/
 	// PARAMETROS DE CONEXÃO
 
-	private String driver = "com.mysql.cj.jdbc.Driver";
-	private String url = "jdbc:mysql://127.0.0.1:3306/dbagenda?useTimezone=true&serverTimezone=UTC";
-	private String user = "root";
-	private String password = "jvc100307";
+	private String driver = "";
+	private String url = ";
+	private String user = "";
+	private String password = "";
 
 	// METODO DE CONEXÃO
 
