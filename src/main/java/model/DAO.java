@@ -11,7 +11,7 @@ public class DAO {
 	// PARAMETROS DE CONEXÃO
 
 	private String driver = "";
-	private String url = ";
+	private String url = "";
 	private String user = "";
 	private String password = "";
 
